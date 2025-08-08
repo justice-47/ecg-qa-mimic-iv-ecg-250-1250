@@ -64,3 +64,11 @@ configs:
   - split: fold5_test
     path: data/fold5_test-*
 ---
+
+# Dataset Details
+This is a randomly split five fold dataset of the [MIMIC-IV-ECG](https://physionet.org/content/mimic-iv-ecg/1.0/) varaint of [ECG-QA](https://arxiv.org/abs/2306.15681) stratified based on patients (i.e., zero patient overlap between training and test).
+The name of the dataset repository is `ecg-qa-mimic-iv-ecg-250-1250` where 250 refers to the sampling frequency and 1250 denotes 5 seconds.
+The code to do the splitting is [here](https://github.com/willxxy/ECG-Bench/blob/main/ecg_bench/create_and_upload_hf.py).
+The dataset contents are under the same license as the original [ECG-QA's license](https://github.com/Jwoo5/ecg-qa?tab=CC-BY-4.0-1-ov-file).
+
+Any questions or issues, please do not hesitate to reach out to the maintainer of [ECG-Bench](https://github.com/willxxy).
