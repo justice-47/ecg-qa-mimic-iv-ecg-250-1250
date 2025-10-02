@@ -1,4 +1,7 @@
 ---
+task_categories:
+- audio-text-to-text
+license: cc-by-4.0
 dataset_info:
   features:
   - name: ecg_path
@@ -50,7 +53,7 @@ configs:
   - split: fold2_train
     path: data/fold2_train-*
   - split: fold2_test
-    path: data/fold2_test-*
+    path: data/data/fold2_test-*
   - split: fold3_train
     path: data/fold3_train-*
   - split: fold3_test
@@ -65,7 +68,12 @@ configs:
     path: data/fold5_test-*
 ---
 
-# Dataset Details
+# Dataset Card for ecg-qa-mimic-iv-ecg-250-1250
+
+**Paper:** [Retrieval-Augmented Generation for Electrocardiogram-Language Models](https://huggingface.co/papers/2510.00261)
+**Code:** [https://github.com/willxxy/ECG-Bench](https://github.com/willxxy/ECG-Bench)
+
+## Dataset Details
 This is a randomly split five fold dataset of the [MIMIC-IV-ECG](https://physionet.org/content/mimic-iv-ecg/1.0/) varaint of [ECG-QA](https://arxiv.org/abs/2306.15681) stratified based on patients (i.e., zero patient overlap between training and test).
 The name of the dataset repository is `ecg-qa-mimic-iv-ecg-250-1250` where 250 refers to the sampling frequency and 1250 denotes 5 seconds.
 The code to do the splitting is [here](https://github.com/willxxy/ECG-Bench/blob/main/ecg_bench/create_and_upload_hf.py).
